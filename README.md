@@ -67,7 +67,7 @@ These numbers show the rules work as designed on errors the generator knows abou
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/regreport-dq-engine.git
+git clone https://github.com/Milind-Byte-Stack/regreport-dq-engine.git
 cd regreport-dq-engine
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
